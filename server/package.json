@@ -1,0 +1,22 @@
+{
+  "name": "pittgamer-server",
+  "version": "1.0.0",
+  "description": "API server for Pittgamer Parts",
+  "scripts": {
+    "start": "node src/index.js",
+    "start:sample": "node src/index.js --sample",
+    "dev": "node --watch src/index.js",
+    "db:reset": "node scripts/reset-db.js",
+    "smoke": "node scripts/smoke.js",
+    "check:mysql": "node scripts/check-mysql.js"
+  },
+  "keywords": [],
+  "author": "",
+  "license": "ISC",
+  "type": "module",
+  "private": "true",
+  "dependencies": {
+    "express": "^5.3.0",
+    "mysql2": "^3.26.0"
+  }
+}
